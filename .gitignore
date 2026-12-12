@@ -1,0 +1,23 @@
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# secrets, never committed
+.env
+.env.*
+!.env.example
+
+# data and outputs are not in git. The training file is fetched by the code, model files are rebuilt by it
+data/
+outputs/
+output/
+*.parquet
+*.npy
+*.zip
+*.onnx
+*.gndc
+slurm-*.log

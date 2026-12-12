@@ -1,0 +1,10 @@
+# The grader of the event ran onnxruntime 1.22.0. The notebooks install that version
+# by themselves when none is present. The versions are left open here.
+numpy
+onnx
+onnxruntime
+pyarrow
+scipy
+torch
+zopfli
+zstandard
